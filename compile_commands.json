@@ -1,0 +1,634 @@
+[
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/05_binary_analysis",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/05_binary_analysis/target.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/05_binary_analysis/target.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src/main.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src/main.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src/math_utils.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src/math_utils.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src/vector.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/02_make_and_multifile/src/vector.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/06_gate_pointer_drills",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/06_gate_pointer_drills/gauntlet.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/06_gate_pointer_drills/gauntlet.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/corrupted_pointer.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/corrupted_pointer.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/infinite_recursion.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/infinite_recursion.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/segfault.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/segfault.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/struct_alignment.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/03_gdb_mastery/struct_alignment.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/adversarial_probe_malloc.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/adversarial_probe_malloc.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/test_adversarial_malloc.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/test_adversarial_malloc.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/test_m6_adversarial_malloc.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/test_m6_adversarial_malloc.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/test_my_malloc.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/tests/test_my_malloc.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/src/my_malloc.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/my_malloc/src/my_malloc.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/adversarial_hardening_test.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/adversarial_hardening_test.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/adversarial_probe.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/adversarial_probe.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/test_kv_store.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/test_kv_store.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/test_m6_adversarial_kv.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/tests/test_m6_adversarial_kv.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/src/crc32.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/src/crc32.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/src/kv_store.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/kv_store/src/kv_store.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/tests/test_sigint_errno.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/tests/test_sigint_errno.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/tests",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/tests/test_zombie_reap.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/tests/test_zombie_reap.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/builtin.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/builtin.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/main.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/main.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/parse.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/parse.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-I/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/include",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/shell.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/07_capstone_projects/minish/src/shell.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/01_compilation_pipeline",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/01_compilation_pipeline/freestanding.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/01_compilation_pipeline/freestanding.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/01_compilation_pipeline",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/01_compilation_pipeline/pipeline.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/01_compilation_pipeline/pipeline.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/hash_broken.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/hash_broken.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/hash_buggy.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/hash_buggy.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/hash_fixed.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/hash_fixed.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/list_broken.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/list_broken.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/list_buggy.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/list_buggy.c"
+  },
+  {
+    "directory": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers",
+    "arguments": [
+      "cc",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-Wstrict-prototypes",
+      "-Wmissing-prototypes",
+      "-D_POSIX_C_SOURCE=200809L",
+      "-D_DEFAULT_SOURCE",
+      "-c",
+      "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/list_fixed.c"
+    ],
+    "file": "/home/uni-kernel/dev/Prog-Lang/C-lab/04_memory_sanitizers/list_fixed.c"
+  }
+]
