@@ -1,0 +1,30 @@
+
+build/isa/telemetry_riscv64-linux-gnu.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <telemetry_pack>:
+       0: fff0c537     	lui	a0, 0xfff0c
+       4: dc150513     	addi	a0, a0, -0x23f
+       8: 8082         	ret
+
+000000000000000a <telemetry_get_version>:
+       a: 4501         	li	a0, 0x0
+       c: 8082         	ret
+
+000000000000000e <telemetry_get_flags>:
+       e: 4501         	li	a0, 0x0
+      10: 8082         	ret
+
+0000000000000012 <telemetry_get_length>:
+      12: 4501         	li	a0, 0x0
+      14: 8082         	ret
+
+0000000000000016 <telemetry_get_sequence>:
+      16: 4501         	li	a0, 0x0
+      18: 8082         	ret
+
+000000000000001a <telemetry_unpack>:
+      1a: fff0c537     	lui	a0, 0xfff0c
+      1e: dc150513     	addi	a0, a0, -0x23f
+      22: 8082         	ret

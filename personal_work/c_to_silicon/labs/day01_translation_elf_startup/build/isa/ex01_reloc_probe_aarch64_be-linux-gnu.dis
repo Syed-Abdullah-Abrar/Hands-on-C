@@ -1,0 +1,19 @@
+
+build/isa/ex01_reloc_probe_aarch64_be-linux-gnu.o:	file format elf64-bigaarch64
+
+Disassembly of section .text:
+
+0000000000000000 <ex01_eval_reloc_pc32>:
+       0: 5297b820     	mov	w0, #0xbdc1             // =48577
+       4: 72bffe00     	movk	w0, #0xfff0, lsl #16
+       8: d65f03c0     	ret
+
+000000000000000c <ex01_clamp_u32>:
+       c: 5297b820     	mov	w0, #0xbdc1             // =48577
+      10: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      14: d65f03c0     	ret
+
+0000000000000018 <ex01_find_auxv_val>:
+      18: 5297b820     	mov	w0, #0xbdc1             // =48577
+      1c: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      20: d65f03c0     	ret

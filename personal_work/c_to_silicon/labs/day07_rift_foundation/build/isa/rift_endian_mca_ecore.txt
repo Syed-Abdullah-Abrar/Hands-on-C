@@ -1,0 +1,68 @@
+Iterations:        100
+Instructions:      1200
+Total Cycles:      379
+Total uOps:        2100
+
+Dispatch Width:    6
+uOps Per Cycle:    5.54
+IPC:               3.17
+Block RThroughput: 3.5
+
+
+Instruction Info:
+[1]: #uOps
+[2]: Latency
+[3]: RThroughput
+[4]: MayLoad
+[5]: MayStore
+[6]: HasSideEffects (U)
+
+[1]    [2]    [3]    [4]    [5]    [6]    Instructions:
+ 2      12    0.50           *            movw	%si, (%rdi)
+ 2      7     0.50                  U     retq
+ 2      12    0.50           *            movl	%esi, (%rdi)
+ 2      7     0.50                  U     retq
+ 2      12    0.50           *            movq	%rsi, (%rdi)
+ 2      7     0.50                  U     retq
+ 1      5     0.33    *                   movzwl	(%rdi), %eax
+ 2      7     0.50                  U     retq
+ 1      5     0.33    *                   movl	(%rdi), %eax
+ 2      7     0.50                  U     retq
+ 1      5     0.33    *                   movq	(%rdi), %rax
+ 2      7     0.50                  U     retq
+
+
+Resources:
+[0]   - ADLPPort00
+[1]   - ADLPPort01
+[2]   - ADLPPort02
+[3]   - ADLPPort03
+[4]   - ADLPPort04
+[5]   - ADLPPort05
+[6]   - ADLPPort06
+[7]   - ADLPPort07
+[8]   - ADLPPort08
+[9]   - ADLPPort09
+[10]  - ADLPPort10
+[11]  - ADLPPort11
+[12]  - ADLPPortInvalid
+
+
+Resource pressure per iteration:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   
+3.00    -     3.00   3.00   1.50    -     3.00   1.50   1.50   1.50   3.00    -      -     
+
+Resource pressure by instruction:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   Instructions:
+ -      -      -      -     0.50    -      -     0.50   0.50   0.50    -      -      -     movw	%si, (%rdi)
+ -      -      -      -      -      -     1.00    -      -      -     1.00    -      -     retq
+ -      -      -      -     0.50    -      -     0.50   0.50   0.50    -      -      -     movl	%esi, (%rdi)
+1.00    -      -     1.00    -      -      -      -      -      -      -      -      -     retq
+ -      -      -      -     0.50    -      -     0.50   0.50   0.50    -      -      -     movq	%rsi, (%rdi)
+ -      -     1.00    -      -      -     1.00    -      -      -      -      -      -     retq
+ -      -      -      -      -      -      -      -      -      -     1.00    -      -     movzwl	(%rdi), %eax
+1.00    -      -     1.00    -      -      -      -      -      -      -      -      -     retq
+ -      -     1.00    -      -      -      -      -      -      -      -      -      -     movl	(%rdi), %eax
+ -      -      -      -      -      -     1.00    -      -      -     1.00    -      -     retq
+ -      -      -     1.00    -      -      -      -      -      -      -      -      -     movq	(%rdi), %rax
+1.00    -     1.00    -      -      -      -      -      -      -      -      -      -     retq

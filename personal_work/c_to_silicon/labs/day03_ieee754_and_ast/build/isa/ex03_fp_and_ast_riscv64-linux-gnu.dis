@@ -1,0 +1,24 @@
+
+build/isa/ex03_fp_and_ast_riscv64-linux-gnu.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <ex03_float_to_bits>:
+       0: fff0c537     	lui	a0, 0xfff0c
+       4: dc150513     	addi	a0, a0, -0x23f
+       8: 8082         	ret
+
+000000000000000a <ex03_fp32_classify_bits>:
+       a: fff0c537     	lui	a0, 0xfff0c
+       e: dc150513     	addi	a0, a0, -0x23f
+      12: 8082         	ret
+
+0000000000000014 <ex03_fp32_ulp_distance>:
+      14: fff0c537     	lui	a0, 0xfff0c
+      18: dc150513     	addi	a0, a0, -0x23f
+      1c: 8082         	ret
+
+000000000000001e <ex03_eval_mask_eq_zero>:
+      1e: fff0c537     	lui	a0, 0xfff0c
+      22: dc150513     	addi	a0, a0, -0x23f
+      26: 8082         	ret

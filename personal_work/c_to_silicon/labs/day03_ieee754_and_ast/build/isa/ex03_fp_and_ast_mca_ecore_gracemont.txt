@@ -1,0 +1,60 @@
+Iterations:        100
+Instructions:      800
+Total Cycles:      209
+Total uOps:        1200
+
+Dispatch Width:    6
+uOps Per Cycle:    5.74
+IPC:               3.83
+Block RThroughput: 2.0
+
+
+Instruction Info:
+[1]: #uOps
+[2]: Latency
+[3]: RThroughput
+[4]: MayLoad
+[5]: MayStore
+[6]: HasSideEffects (U)
+
+[1]    [2]    [3]    [4]    [5]    [6]    Instructions:
+ 1      1     0.20                        movl	$-999999, %eax
+ 2      7     0.50                  U     retq
+ 1      1     0.20                        movl	$-999999, %eax
+ 2      7     0.50                  U     retq
+ 1      1     0.20                        movl	$-999999, %eax
+ 2      7     0.50                  U     retq
+ 1      1     0.20                        movl	$-999999, %eax
+ 2      7     0.50                  U     retq
+
+
+Resources:
+[0]   - ADLPPort00
+[1]   - ADLPPort01
+[2]   - ADLPPort02
+[3]   - ADLPPort03
+[4]   - ADLPPort04
+[5]   - ADLPPort05
+[6]   - ADLPPort06
+[7]   - ADLPPort07
+[8]   - ADLPPort08
+[9]   - ADLPPort09
+[10]  - ADLPPort10
+[11]  - ADLPPort11
+[12]  - ADLPPortInvalid
+
+
+Resource pressure per iteration:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   
+2.00   1.33   1.33   1.33    -     1.33   2.00    -      -      -     1.34   1.34    -     
+
+Resource pressure by instruction:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   Instructions:
+ -     0.33    -      -      -     0.33    -      -      -      -      -     0.34    -     movl	$-999999, %eax
+ -      -     0.33   0.33    -      -     1.00    -      -      -     0.34    -      -     retq
+ -     0.33    -      -      -     0.34    -      -      -      -      -     0.33    -     movl	$-999999, %eax
+1.00    -     0.33   0.34    -      -      -      -      -      -     0.33    -      -     retq
+ -     0.34    -      -      -     0.33    -      -      -      -      -     0.33    -     movl	$-999999, %eax
+ -      -     0.34   0.33    -      -     1.00    -      -      -     0.33    -      -     retq
+ -     0.33    -      -      -     0.33    -      -      -      -      -     0.34    -     movl	$-999999, %eax
+1.00    -     0.33   0.33    -      -      -      -      -      -     0.34    -      -     retq

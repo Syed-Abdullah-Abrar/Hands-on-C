@@ -1,0 +1,30 @@
+
+build/isa/telemetry_aarch64_be-linux-gnu.o:	file format elf64-bigaarch64
+
+Disassembly of section .text:
+
+0000000000000000 <telemetry_pack>:
+       0: 5297b820     	mov	w0, #0xbdc1             // =48577
+       4: 72bffe00     	movk	w0, #0xfff0, lsl #16
+       8: d65f03c0     	ret
+
+000000000000000c <telemetry_get_version>:
+       c: 2a1f03e0     	mov	w0, wzr
+      10: d65f03c0     	ret
+
+0000000000000014 <telemetry_get_flags>:
+      14: 2a1f03e0     	mov	w0, wzr
+      18: d65f03c0     	ret
+
+000000000000001c <telemetry_get_length>:
+      1c: 2a1f03e0     	mov	w0, wzr
+      20: d65f03c0     	ret
+
+0000000000000024 <telemetry_get_sequence>:
+      24: 2a1f03e0     	mov	w0, wzr
+      28: d65f03c0     	ret
+
+000000000000002c <telemetry_unpack>:
+      2c: 5297b820     	mov	w0, #0xbdc1             // =48577
+      30: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      34: d65f03c0     	ret

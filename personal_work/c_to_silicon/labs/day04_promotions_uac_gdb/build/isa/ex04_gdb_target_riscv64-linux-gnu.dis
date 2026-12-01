@@ -1,0 +1,24 @@
+
+build/isa/ex04_gdb_target_riscv64-linux-gnu.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <ex04_safe_less_i32_u32>:
+       0: fff0c537     	lui	a0, 0xfff0c
+       4: dc150513     	addi	a0, a0, -0x23f
+       8: 8082         	ret
+
+000000000000000a <ex04_u8_promoted_sum>:
+       a: fff0c537     	lui	a0, 0xfff0c
+       e: dc150513     	addi	a0, a0, -0x23f
+      12: 8082         	ret
+
+0000000000000014 <ex04_euclid_mod_i32>:
+      14: fff0c537     	lui	a0, 0xfff0c
+      18: dc150513     	addi	a0, a0, -0x23f
+      1c: 8082         	ret
+
+000000000000001e <ex04_reverse_weighted_sum>:
+      1e: fff0c537     	lui	a0, 0xfff0c
+      22: dc150513     	addi	a0, a0, -0x23f
+      26: 8082         	ret

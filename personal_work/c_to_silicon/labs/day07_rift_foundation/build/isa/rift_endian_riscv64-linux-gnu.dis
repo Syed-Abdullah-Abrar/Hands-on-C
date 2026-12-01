@@ -1,0 +1,84 @@
+
+build/isa/rift_endian_riscv64-linux-gnu.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <rift_store_u16_le>:
+       0: 0085d613     	srli	a2, a1, 0x8
+       4: 890c         	sb	a1, 0x0(a0)
+       6: 8950         	sb	a2, 0x1(a0)
+       8: 8082         	ret
+
+000000000000000a <rift_store_u32_le>:
+       a: 0085d613     	srli	a2, a1, 0x8
+       e: 0105d693     	srli	a3, a1, 0x10
+      12: 0185d713     	srli	a4, a1, 0x18
+      16: 890c         	sb	a1, 0x0(a0)
+      18: 8950         	sb	a2, 0x1(a0)
+      1a: 8934         	sb	a3, 0x2(a0)
+      1c: 8978         	sb	a4, 0x3(a0)
+      1e: 8082         	ret
+
+0000000000000020 <rift_store_u64_le>:
+      20: 0085d613     	srli	a2, a1, 0x8
+      24: 0105d693     	srli	a3, a1, 0x10
+      28: 0185d713     	srli	a4, a1, 0x18
+      2c: 0205d813     	srli	a6, a1, 0x20
+      30: 0285d793     	srli	a5, a1, 0x28
+      34: 890c         	sb	a1, 0x0(a0)
+      36: 8950         	sb	a2, 0x1(a0)
+      38: 8934         	sb	a3, 0x2(a0)
+      3a: 8978         	sb	a4, 0x3(a0)
+      3c: 0305d613     	srli	a2, a1, 0x30
+      40: 91e1         	srli	a1, a1, 0x38
+      42: 01050223     	sb	a6, 0x4(a0)
+      46: 00f502a3     	sb	a5, 0x5(a0)
+      4a: 00c50323     	sb	a2, 0x6(a0)
+      4e: 00b503a3     	sb	a1, 0x7(a0)
+      52: 8082         	ret
+
+0000000000000054 <rift_load_u16_le>:
+      54: 814c         	lbu	a1, 0x1(a0)
+      56: 8108         	lbu	a0, 0x0(a0)
+      58: 05a2         	slli	a1, a1, 0x8
+      5a: 8d4d         	or	a0, a0, a1
+      5c: 9d69         	zext.h	a0, a0
+      5e: 8082         	ret
+
+0000000000000060 <rift_load_u32_le>:
+      60: 814c         	lbu	a1, 0x1(a0)
+      62: 8110         	lbu	a2, 0x0(a0)
+      64: 8134         	lbu	a3, 0x2(a0)
+      66: 8168         	lbu	a0, 0x3(a0)
+      68: 05a2         	slli	a1, a1, 0x8
+      6a: 8dd1         	or	a1, a1, a2
+      6c: 06c2         	slli	a3, a3, 0x10
+      6e: 0185151b     	slliw	a0, a0, 0x18
+      72: 8d55         	or	a0, a0, a3
+      74: 8d4d         	or	a0, a0, a1
+      76: 8082         	ret
+
+0000000000000078 <rift_load_u64_le>:
+      78: 814c         	lbu	a1, 0x1(a0)
+      7a: 8130         	lbu	a2, 0x2(a0)
+      7c: 8174         	lbu	a3, 0x3(a0)
+      7e: 8118         	lbu	a4, 0x0(a0)
+      80: 05a2         	slli	a1, a1, 0x8
+      82: 0642         	slli	a2, a2, 0x10
+      84: 06e2         	slli	a3, a3, 0x18
+      86: 8dd9         	or	a1, a1, a4
+      88: 8e55         	or	a2, a2, a3
+      8a: 00454683     	lbu	a3, 0x4(a0)
+      8e: 00554703     	lbu	a4, 0x5(a0)
+      92: 00654783     	lbu	a5, 0x6(a0)
+      96: 00754503     	lbu	a0, 0x7(a0)
+      9a: 1682         	slli	a3, a3, 0x20
+      9c: 1722         	slli	a4, a4, 0x28
+      9e: 8ed9         	or	a3, a3, a4
+      a0: 8dd1         	or	a1, a1, a2
+      a2: 17c2         	slli	a5, a5, 0x30
+      a4: 8edd         	or	a3, a3, a5
+      a6: 8dd5         	or	a1, a1, a3
+      a8: 1562         	slli	a0, a0, 0x38
+      aa: 8d4d         	or	a0, a0, a1
+      ac: 8082         	ret

@@ -1,0 +1,33 @@
+
+build/isa/rift_endian_x86_64-linux-gnu.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <rift_store_u16_le>:
+       0: 66 89 37                     	movw	%si, (%rdi)
+       3: c3                           	retq
+       4: 66 66 66 2e 0f 1f 84 00 00 00 00 00  	nopw	%cs:(%rax,%rax)
+
+0000000000000010 <rift_store_u32_le>:
+      10: 89 37                        	movl	%esi, (%rdi)
+      12: c3                           	retq
+      13: 66 66 66 66 2e 0f 1f 84 00 00 00 00 00       	nopw	%cs:(%rax,%rax)
+
+0000000000000020 <rift_store_u64_le>:
+      20: 48 89 37                     	movq	%rsi, (%rdi)
+      23: c3                           	retq
+      24: 66 66 66 2e 0f 1f 84 00 00 00 00 00  	nopw	%cs:(%rax,%rax)
+
+0000000000000030 <rift_load_u16_le>:
+      30: 0f b7 07                     	movzwl	(%rdi), %eax
+      33: c3                           	retq
+      34: 66 66 66 2e 0f 1f 84 00 00 00 00 00  	nopw	%cs:(%rax,%rax)
+
+0000000000000040 <rift_load_u32_le>:
+      40: 8b 07                        	movl	(%rdi), %eax
+      42: c3                           	retq
+      43: 66 66 66 66 2e 0f 1f 84 00 00 00 00 00       	nopw	%cs:(%rax,%rax)
+
+0000000000000050 <rift_load_u64_le>:
+      50: 48 8b 07                     	movq	(%rdi), %rax
+      53: c3                           	retq

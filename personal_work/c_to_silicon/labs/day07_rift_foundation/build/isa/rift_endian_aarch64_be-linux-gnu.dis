@@ -1,0 +1,35 @@
+
+build/isa/rift_endian_aarch64_be-linux-gnu.o:	file format elf64-bigaarch64
+
+Disassembly of section .text:
+
+0000000000000000 <rift_store_u16_le>:
+       0: 5ac00828     	rev	w8, w1
+       4: 53107d08     	lsr	w8, w8, #16
+       8: 79000008     	strh	w8, [x0]
+       c: d65f03c0     	ret
+
+0000000000000010 <rift_store_u32_le>:
+      10: 5ac00828     	rev	w8, w1
+      14: b9000008     	str	w8, [x0]
+      18: d65f03c0     	ret
+
+000000000000001c <rift_store_u64_le>:
+      1c: dac00c28     	rev	x8, x1
+      20: f9000008     	str	x8, [x0]
+      24: d65f03c0     	ret
+
+0000000000000028 <rift_load_u16_le>:
+      28: 79400008     	ldrh	w8, [x0]
+      2c: 5ac00500     	rev16	w0, w8
+      30: d65f03c0     	ret
+
+0000000000000034 <rift_load_u32_le>:
+      34: b9400008     	ldr	w8, [x0]
+      38: 5ac00900     	rev	w0, w8
+      3c: d65f03c0     	ret
+
+0000000000000040 <rift_load_u64_le>:
+      40: f9400008     	ldr	x8, [x0]
+      44: dac00d00     	rev	x0, x8
+      48: d65f03c0     	ret

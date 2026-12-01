@@ -1,0 +1,57 @@
+
+build/isa/isa_showcase_x86_64-linux-gnu.o:	file format elf64-x86-64
+
+Disassembly of section .text:
+
+0000000000000000 <bitfield_pack>:
+       0: c1 e7 1d                     	shll	$0x1d, %edi
+       3: 83 e6 1f                     	andl	$0x1f, %esi
+       6: c1 e6 18                     	shll	$0x18, %esi
+       9: 8d 04 3e                     	leal	(%rsi,%rdi), %eax
+       c: c3                           	retq
+       d: 0f 1f 00                     	nopl	(%rax)
+
+0000000000000010 <clear_lowest_one>:
+      10: 8d 47 ff                     	leal	-0x1(%rdi), %eax
+      13: 21 f8                        	andl	%edi, %eax
+      15: c3                           	retq
+      16: 66 2e 0f 1f 84 00 00 00 00 00	nopw	%cs:(%rax,%rax)
+
+0000000000000020 <isolate_lowest_one>:
+      20: 89 f8                        	movl	%edi, %eax
+      22: f7 d8                        	negl	%eax
+      24: 21 f8                        	andl	%edi, %eax
+      26: c3                           	retq
+      27: 66 0f 1f 84 00 00 00 00 00   	nopw	(%rax,%rax)
+
+0000000000000030 <and_not_mask>:
+      30: 89 f8                        	movl	%edi, %eax
+      32: f7 d0                        	notl	%eax
+      34: 21 f0                        	andl	%esi, %eax
+      36: c3                           	retq
+      37: 66 0f 1f 84 00 00 00 00 00   	nopw	(%rax,%rax)
+
+0000000000000040 <rotate_right32>:
+      40: 89 f1                        	movl	%esi, %ecx
+      42: 89 f8                        	movl	%edi, %eax
+      44: d3 c8                        	rorl	%cl, %eax
+      46: c3                           	retq
+      47: 66 0f 1f 84 00 00 00 00 00   	nopw	(%rax,%rax)
+
+0000000000000050 <load_be32_bytes>:
+      50: 8b 07                        	movl	(%rdi), %eax
+      52: 0f c8                        	bswapl	%eax
+      54: c3                           	retq
+      55: 66 66 2e 0f 1f 84 00 00 00 00 00     	nopw	%cs:(%rax,%rax)
+
+0000000000000060 <kernighan_popcount32>:
+      60: 31 c0                        	xorl	%eax, %eax
+      62: 85 ff                        	testl	%edi, %edi
+      64: 74 15                        	je	0x7b <kernighan_popcount32+0x1b>
+      66: 66 2e 0f 1f 84 00 00 00 00 00	nopw	%cs:(%rax,%rax)
+      70: 8d 4f ff                     	leal	-0x1(%rdi), %ecx
+      73: ff c0                        	incl	%eax
+      75: 21 f9                        	andl	%edi, %ecx
+      77: 89 cf                        	movl	%ecx, %edi
+      79: 75 f5                        	jne	0x70 <kernighan_popcount32+0x10>
+      7b: c3                           	retq

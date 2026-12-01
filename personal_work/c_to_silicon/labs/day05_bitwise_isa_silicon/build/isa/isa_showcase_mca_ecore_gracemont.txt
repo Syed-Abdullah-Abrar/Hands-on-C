@@ -1,0 +1,82 @@
+Iterations:        100
+Instructions:      1900
+Total Cycles:      559
+Total uOps:        2800
+
+Dispatch Width:    6
+uOps Per Cycle:    5.01
+IPC:               3.40
+Block RThroughput: 5.5
+
+
+Instruction Info:
+[1]: #uOps
+[2]: Latency
+[3]: RThroughput
+[4]: MayLoad
+[5]: MayStore
+[6]: HasSideEffects (U)
+
+[1]    [2]    [3]    [4]    [5]    [6]    Instructions:
+ 1      1     0.50                        shll	$29, %edi
+ 1      2     0.20                        andl	$31, %esi
+ 1      1     0.50                        shll	$24, %esi
+ 1      1     1.00                        leal	(%rsi,%rdi), %eax
+ 2      7     0.50                  U     retq
+ 1      2     0.33                        blsrl	%edi, %eax
+ 2      7     0.50                  U     retq
+ 1      2     0.33                        blsil	%edi, %eax
+ 2      7     0.50                  U     retq
+ 1      2     0.33                        andnl	%esi, %edi, %eax
+ 2      7     0.50                  U     retq
+ 1      0     0.20                        movl	%esi, %ecx
+ 1      0     0.20                        movl	%edi, %eax
+ 2      2     1.00                        rorl	%cl, %eax
+ 2      7     0.50                  U     retq
+ 2      6     1.00    *                   movbel	(%rdi), %eax
+ 2      7     0.50                  U     retq
+ 1      3     1.00                        popcntl	%edi, %eax
+ 2      7     0.50                  U     retq
+
+
+Resources:
+[0]   - ADLPPort00
+[1]   - ADLPPort01
+[2]   - ADLPPort02
+[3]   - ADLPPort03
+[4]   - ADLPPort04
+[5]   - ADLPPort05
+[6]   - ADLPPort06
+[7]   - ADLPPort07
+[8]   - ADLPPort08
+[9]   - ADLPPort09
+[10]  - ADLPPort10
+[11]  - ADLPPort11
+[12]  - ADLPPortInvalid
+
+
+Resource pressure per iteration:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   
+5.50   3.99   2.66   2.67    -     2.48   5.50    -      -      -     2.67   2.53    -     
+
+Resource pressure by instruction:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   Instructions:
+0.49    -      -      -      -      -     0.51    -      -      -      -      -      -     shll	$29, %edi
+ -      -      -      -      -     0.47    -      -      -      -      -     0.53    -     andl	$31, %esi
+0.49    -      -      -      -      -     0.51    -      -      -      -      -      -     shll	$24, %esi
+ -     1.00    -      -      -      -      -      -      -      -      -      -      -     leal	(%rsi,%rdi), %eax
+0.51    -     0.33   0.33    -      -     0.49    -      -      -     0.34    -      -     retq
+ -      -      -      -      -     0.96    -      -      -      -      -     0.04    -     blsrl	%edi, %eax
+0.49    -     0.32   0.35    -      -     0.51    -      -      -     0.33    -      -     retq
+ -     0.91    -      -      -     0.04    -      -      -      -      -     0.05    -     blsil	%edi, %eax
+0.52    -     0.35   0.33    -      -     0.48    -      -      -     0.32    -      -     retq
+ -      -      -      -      -     0.96    -      -      -      -      -     0.04    -     andnl	%esi, %edi, %eax
+0.49    -     0.33   0.33    -      -     0.51    -      -      -     0.34    -      -     retq
+ -      -      -      -      -     0.04    -      -      -      -      -     0.96    -     movl	%esi, %ecx
+ -     0.08    -      -      -     0.01    -      -      -      -      -     0.91    -     movl	%edi, %eax
+1.00    -      -      -      -      -     1.00    -      -      -      -      -      -     rorl	%cl, %eax
+0.51    -     0.33   0.33    -      -     0.49    -      -      -     0.34    -      -     retq
+ -     1.00   0.34   0.32    -      -      -      -      -      -     0.34    -      -     movbel	(%rdi), %eax
+0.50    -     0.33   0.33    -      -     0.50    -      -      -     0.34    -      -     retq
+ -     1.00    -      -      -      -      -      -      -      -      -      -      -     popcntl	%edi, %eax
+0.50    -     0.33   0.35    -      -     0.50    -      -      -     0.32    -      -     retq

@@ -1,0 +1,24 @@
+
+build/isa/ex04_gdb_target_aarch64_be-linux-gnu.o:	file format elf64-bigaarch64
+
+Disassembly of section .text:
+
+0000000000000000 <ex04_safe_less_i32_u32>:
+       0: 5297b820     	mov	w0, #0xbdc1             // =48577
+       4: 72bffe00     	movk	w0, #0xfff0, lsl #16
+       8: d65f03c0     	ret
+
+000000000000000c <ex04_u8_promoted_sum>:
+       c: 5297b820     	mov	w0, #0xbdc1             // =48577
+      10: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      14: d65f03c0     	ret
+
+0000000000000018 <ex04_euclid_mod_i32>:
+      18: 5297b820     	mov	w0, #0xbdc1             // =48577
+      1c: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      20: d65f03c0     	ret
+
+0000000000000024 <ex04_reverse_weighted_sum>:
+      24: 5297b820     	mov	w0, #0xbdc1             // =48577
+      28: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      2c: d65f03c0     	ret

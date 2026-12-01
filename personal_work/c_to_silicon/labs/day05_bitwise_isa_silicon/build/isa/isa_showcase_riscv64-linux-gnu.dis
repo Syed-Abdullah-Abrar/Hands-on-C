@@ -1,0 +1,46 @@
+
+build/isa/isa_showcase_riscv64-linux-gnu.o:	file format elf64-littleriscv
+
+Disassembly of section .text:
+
+0000000000000000 <bitfield_pack>:
+       0: 01d5151b     	slliw	a0, a0, 0x1d
+       4: 15ee         	slli	a1, a1, 0x3b
+       6: 918d         	srli	a1, a1, 0x23
+       8: 8d4d         	or	a0, a0, a1
+       a: 8082         	ret
+
+000000000000000c <clear_lowest_one>:
+       c: fff5059b     	addiw	a1, a0, -0x1
+      10: 8d6d         	and	a0, a0, a1
+      12: 8082         	ret
+
+0000000000000014 <isolate_lowest_one>:
+      14: 40a005bb     	negw	a1, a0
+      18: 8d6d         	and	a0, a0, a1
+      1a: 8082         	ret
+
+000000000000001c <and_not_mask>:
+      1c: 40a5f533     	andn	a0, a1, a0
+      20: 8082         	ret
+
+0000000000000022 <rotate_right32>:
+      22: 60b5553b     	rorw	a0, a0, a1
+      26: 8082         	ret
+
+0000000000000028 <load_be32_bytes>:
+      28: 810c         	lbu	a1, 0x0(a0)
+      2a: 8150         	lbu	a2, 0x1(a0)
+      2c: 8134         	lbu	a3, 0x2(a0)
+      2e: 8168         	lbu	a0, 0x3(a0)
+      30: 0185959b     	slliw	a1, a1, 0x18
+      34: 0642         	slli	a2, a2, 0x10
+      36: 8dd1         	or	a1, a1, a2
+      38: 06a2         	slli	a3, a3, 0x8
+      3a: 8d55         	or	a0, a0, a3
+      3c: 8d4d         	or	a0, a0, a1
+      3e: 8082         	ret
+
+0000000000000040 <kernighan_popcount32>:
+      40: 6025151b     	cpopw	a0, a0
+      44: 8082         	ret

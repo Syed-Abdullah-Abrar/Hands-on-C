@@ -1,0 +1,38 @@
+
+build/isa/isa_showcase_aarch64_be-linux-gnu.o:	file format elf64-bigaarch64
+
+Disassembly of section .text:
+
+0000000000000000 <bitfield_pack>:
+       0: 53030800     	lsl	w0, w0, #29
+       4: 33081020     	bfi	w0, w1, #24, #5
+       8: d65f03c0     	ret
+
+000000000000000c <clear_lowest_one>:
+       c: 51000408     	sub	w8, w0, #0x1
+      10: 0a000100     	and	w0, w8, w0
+      14: d65f03c0     	ret
+
+0000000000000018 <isolate_lowest_one>:
+      18: 4b0003e8     	neg	w8, w0
+      1c: 0a080000     	and	w0, w0, w8
+      20: d65f03c0     	ret
+
+0000000000000024 <and_not_mask>:
+      24: 0a200020     	bic	w0, w1, w0
+      28: d65f03c0     	ret
+
+000000000000002c <rotate_right32>:
+      2c: 1ac12c00     	ror	w0, w0, w1
+      30: d65f03c0     	ret
+
+0000000000000034 <load_be32_bytes>:
+      34: b9400000     	ldr	w0, [x0]
+      38: d65f03c0     	ret
+
+000000000000003c <kernighan_popcount32>:
+      3c: 1e270000     	fmov	s0, w0
+      40: 0e205800     	cnt	v0.8b, v0.8b
+      44: 0e31b800     	addv	b0, v0.8b
+      48: 1e260000     	fmov	w0, s0
+      4c: d65f03c0     	ret

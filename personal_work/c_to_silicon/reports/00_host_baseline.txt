@@ -1,0 +1,68 @@
+======================================================================
+C-TO-SILICON HOST HARDWARE, KERNEL & ABI BASELINE
+Generated: 2026-11-24T16:37:06+05:30
+======================================================================
+
+--- [1] KERNEL, PAGE SIZE & DATA MODEL ---
+Linux uni-kernel-IdeaPad-Slim-3 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026 x86_64 GNU/Linux
+LONG_BIT      : 64
+PAGE_SIZE     : 4096 bytes
+LEVEL1_DCACHE_LINESIZE : 64 bytes
+
+--- [2] HYBRID CPU TOPOLOGY & PMU DOMAINS ---
+Golden Cove P-core CPUs (cpu_core): 0-7
+Gracemont   E-core CPUs (cpu_atom): 8-11
+CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
+  0    0      0    0 0:0:0:0          yes 4400.0000 400.0000 1085.3370
+  1    0      0    0 0:0:0:0          yes 4400.0000 400.0000 2642.1321
+  2    0      0    1 4:4:1:0          yes 4400.0000 400.0000  706.3490
+  3    0      0    1 4:4:1:0          yes 4400.0000 400.0000  400.0000
+  4    0      0    2 8:8:2:0          yes 4400.0000 400.0000 3896.7510
+  5    0      0    2 8:8:2:0          yes 4400.0000 400.0000 3007.9050
+  6    0      0    3 12:12:3:0        yes 4400.0000 400.0000 3856.6460
+  7    0      0    3 12:12:3:0        yes 4400.0000 400.0000  400.0000
+  8    0      0    4 20:20:5:0        yes 3300.0000 400.0000 3300.3091
+  9    0      0    5 21:21:5:0        yes 3300.0000 400.0000 3298.1211
+ 10    0      0    6 22:22:5:0        yes 3300.0000 400.0000 3302.3081
+ 11    0      0    7 23:23:5:0        yes 3300.0000 400.0000 3299.9419
+
+--- [3] EXACT CACHE GEOMETRY FROM SYSFS (CPU0 P-CORE vs CPU8 E-CORE) ---
+[cpu0]
+  index0 L1 Data        size=48K     line=64B ways=12 shared_cpus=0-1
+  index1 L1 Instruction size=32K     line=64B ways=8  shared_cpus=0-1
+  index2 L2 Unified     size=1280K   line=64B ways=10 shared_cpus=0-1
+  index3 L3 Unified     size=12288K  line=64B ways=8  shared_cpus=0-11
+[cpu8]
+  index0 L1 Data        size=32K     line=64B ways=8  shared_cpus=8
+  index1 L1 Instruction size=64K     line=64B ways=8  shared_cpus=8
+  index2 L2 Unified     size=2048K   line=64B ways=16 shared_cpus=8-11
+  index3 L3 Unified     size=12288K  line=64B ways=8  shared_cpus=0-11
+
+--- [4] MEMORY & PERF KERNEL POLICY ---
+               total        used        free      shared  buff/cache   available
+Mem:            14Gi       7.9Gi       1.6Gi       1.8Gi       6.1Gi       6.9Gi
+Swap:          4.0Gi        22Mi       4.0Gi
+perf_event_paranoid : 4
+randomize_va_space  : 2 (2 = full ASLR)
+
+--- [5] VERIFIED TOOLCHAIN VERSIONS ---
+  gcc              : gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+  clang            : Ubuntu clang version 21.1.8 (6ubuntu1)
+  gdb              : GNU gdb (Ubuntu 17.1-2ubuntu1) 17.1
+  make             : GNU Make 4.4.1
+  ld               : GNU ld (GNU Binutils for Ubuntu) 2.46
+  readelf          : GNU readelf (GNU Binutils for Ubuntu) 2.46
+  objdump          : GNU objdump (GNU Binutils for Ubuntu) 2.46
+  nm               : GNU nm (GNU Binutils for Ubuntu) 2.46
+  llvm-objdump-21  : Ubuntu LLVM version 21.1.8
+  llvm-readelf-21  : Ubuntu LLVM version 21.1.8
+  llvm-mca-21      : Ubuntu LLVM version 21.1.8
+  valgrind         : valgrind-3.26.0
+  strace           : strace -- version 6.19
+  perf             : perf version 7.0.14
+
+--- [6] MULTI-ISA ABI DEFAULTS (PLAIN CHAR SIGNEDNESS & ENDIANNESS) ---
+  x86_64-linux-gnu       -> #define __BYTE_ORDER__ __ORDER_LITTLE_ENDIAN__ #define __LP64__ 1 
+  aarch64-linux-gnu      -> #define __BYTE_ORDER__ __ORDER_LITTLE_ENDIAN__ #define __CHAR_UNSIGNED__ 1 #define __LP64__ 1 
+  aarch64_be-linux-gnu   -> #define __BYTE_ORDER__ __ORDER_BIG_ENDIAN__ #define __CHAR_UNSIGNED__ 1 #define __LP64__ 1 
+  riscv64-linux-gnu      -> #define __BYTE_ORDER__ __ORDER_LITTLE_ENDIAN__ #define __CHAR_UNSIGNED__ 1 #define __LP64__ 1 

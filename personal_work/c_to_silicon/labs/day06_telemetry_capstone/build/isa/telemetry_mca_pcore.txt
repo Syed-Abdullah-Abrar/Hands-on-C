@@ -1,0 +1,68 @@
+Iterations:        100
+Instructions:      1200
+Total Cycles:      309
+Total uOps:        1800
+
+Dispatch Width:    6
+uOps Per Cycle:    5.83
+IPC:               3.88
+Block RThroughput: 3.0
+
+
+Instruction Info:
+[1]: #uOps
+[2]: Latency
+[3]: RThroughput
+[4]: MayLoad
+[5]: MayStore
+[6]: HasSideEffects (U)
+
+[1]    [2]    [3]    [4]    [5]    [6]    Instructions:
+ 1      1     0.20                        movl	$-999999, %eax
+ 2      7     0.50                  U     retq
+ 1      2     0.20                        xorl	%eax, %eax
+ 2      7     0.50                  U     retq
+ 1      2     0.20                        xorl	%eax, %eax
+ 2      7     0.50                  U     retq
+ 1      2     0.20                        xorl	%eax, %eax
+ 2      7     0.50                  U     retq
+ 1      2     0.20                        xorl	%eax, %eax
+ 2      7     0.50                  U     retq
+ 1      1     0.20                        movl	$-999999, %eax
+ 2      7     0.50                  U     retq
+
+
+Resources:
+[0]   - ADLPPort00
+[1]   - ADLPPort01
+[2]   - ADLPPort02
+[3]   - ADLPPort03
+[4]   - ADLPPort04
+[5]   - ADLPPort05
+[6]   - ADLPPort06
+[7]   - ADLPPort07
+[8]   - ADLPPort08
+[9]   - ADLPPort09
+[10]  - ADLPPort10
+[11]  - ADLPPort11
+[12]  - ADLPPortInvalid
+
+
+Resource pressure per iteration:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   
+3.00   2.00   2.00   2.00    -     2.00   3.00    -      -      -     2.00   2.00    -     
+
+Resource pressure by instruction:
+[0]    [1]    [2]    [3]    [4]    [5]    [6]    [7]    [8]    [9]    [10]   [11]   [12]   Instructions:
+ -      -      -      -      -     0.01    -      -      -      -      -     0.99    -     movl	$-999999, %eax
+ -      -      -      -      -      -     1.00    -      -      -     1.00    -      -     retq
+ -     0.99    -      -      -     0.01    -      -      -      -      -      -      -     xorl	%eax, %eax
+1.00    -      -     1.00    -      -      -      -      -      -      -      -      -     retq
+ -     0.99    -      -      -      -      -      -      -      -      -     0.01    -     xorl	%eax, %eax
+ -      -     1.00    -      -      -     1.00    -      -      -      -      -      -     retq
+ -      -      -      -      -     0.01    -      -      -      -      -     0.99    -     xorl	%eax, %eax
+1.00    -      -      -      -      -      -      -      -      -     1.00    -      -     retq
+ -     0.01    -      -      -     0.98    -      -      -      -      -     0.01    -     xorl	%eax, %eax
+ -      -      -     1.00    -      -     1.00    -      -      -      -      -      -     retq
+ -     0.01    -      -      -     0.99    -      -      -      -      -      -      -     movl	$-999999, %eax
+1.00    -     1.00    -      -      -      -      -      -      -      -      -      -     retq

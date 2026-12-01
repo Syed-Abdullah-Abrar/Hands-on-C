@@ -1,0 +1,24 @@
+
+build/isa/ex03_fp_and_ast_aarch64-linux-gnu.o:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000000000 <ex03_float_to_bits>:
+       0: 5297b820     	mov	w0, #0xbdc1             // =48577
+       4: 72bffe00     	movk	w0, #0xfff0, lsl #16
+       8: d65f03c0     	ret
+
+000000000000000c <ex03_fp32_classify_bits>:
+       c: 5297b820     	mov	w0, #0xbdc1             // =48577
+      10: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      14: d65f03c0     	ret
+
+0000000000000018 <ex03_fp32_ulp_distance>:
+      18: 5297b820     	mov	w0, #0xbdc1             // =48577
+      1c: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      20: d65f03c0     	ret
+
+0000000000000024 <ex03_eval_mask_eq_zero>:
+      24: 5297b820     	mov	w0, #0xbdc1             // =48577
+      28: 72bffe00     	movk	w0, #0xfff0, lsl #16
+      2c: d65f03c0     	ret
